@@ -6,7 +6,7 @@
 # Modeling domain settings
 # =====================================================================
 
-root_path                           | /project/6079554/share/camels-mx/nawm_cwarhm_output
+root_path | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs
 domain_name                         | MX_11028
 
 
@@ -83,7 +83,7 @@ exe_name_mizuroute          | mizuroute.exe
 forcing_raw_time            | 1950,2019
 
 # LAT_MAX/LON_MIN/LAT_MIN/LON_MAX
-forcing_raw_space                   | 24.440056/-104.227167/23.390500/-103.230833
+forcing_raw_space            | 24.240056/-104.027167/23.590500/-103.430833
 
 forcing_time_step_size      | 3600
 forcing_measurement_height  | 3
@@ -98,7 +98,7 @@ forcing_emearth_precip              | prcp_corrected
 forcing_era5_path           | /project/rrg-alpie/data/meteorological-data/era5
 
 # Forcing-grid shapefiles used for EASYMORE.
-forcing_shape_path                  | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/shapefiles/forcing
+forcing_shape_path                  | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/shapefiles/forcing
 
 # Legacy CWARHM setting retained for compatibility.
 forcing_shape_name          | ERA5_grid.shp
@@ -112,12 +112,12 @@ forcing_shape_lat_name      | lat
 forcing_shape_lon_name      | lon
 
 # Forcing workflow paths.
-forcing_geo_path                    | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/forcing/0_geopotential
-forcing_raw_path                    | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/forcing/1_raw_data
-forcing_merged_path                 | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/forcing/2_merged_data
-forcing_easymore_path               | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/forcing/3_temp_easymore
-forcing_basin_avg_path              | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/forcing/3_basin_averaged_data
-forcing_summa_path                  | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/forcing/4_SUMMA_input
+forcing_geo_path                    | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/forcing/0_geopotential
+forcing_raw_path                    | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/forcing/1_raw_data
+forcing_merged_path                 | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/forcing/2_merged_data
+forcing_easymore_path               | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/forcing/3_temp_easymore
+forcing_basin_avg_path              | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/forcing/3_basin_averaged_data
+forcing_summa_path                  | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/forcing/4_SUMMA_input
 
 
 # =====================================================================
@@ -130,8 +130,8 @@ parameter_dem_file_template | elv_{}{}.tar
 parameter_dem_raw_path      | default
 parameter_dem_unpack_path   | default
 parameter_dem_vrt1_path     | default
-parameter_dem_vrt2_path             | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/parameters/dem/4_domain_vrt
-parameter_dem_tif_path              | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/parameters/dem/5_elevation
+parameter_dem_vrt2_path             | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/parameters/dem/4_domain_vrt
+parameter_dem_tif_path              | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/parameters/dem/5_elevation
 
 parameter_dem_tif_name      | elevation.tif
 
@@ -145,7 +145,7 @@ parameter_soil_hydro_ID     | 1361509511e44adfba814f6950c6e742
 parameter_soil_raw_path             | /project/6102189/data/geospatial-data/soil_classes
 
 # Shared FIR soil-class product.
-parameter_soil_domain_path          | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/parameters/soilclass/2_soil_classes_domain
+parameter_soil_domain_path          | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/parameters/soilclass/2_soil_classes_domain
 parameter_soil_tif_name     | soil_classes.tif
 
 
@@ -161,10 +161,10 @@ parameter_land_raw_path     | /project/rrg-alpie/data/geospatial-data/MODIS/MCD1
 
 parameter_land_vrt1_path    | default
 parameter_land_vrt2_path    | default
-parameter_land_vrt3_path            | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/parameters/landclass/4_domain_vrt_epsg_4326
-parameter_land_vrt4_path            | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/parameters/landclass/5_multiband_domain_vrt_epsg_4326
-parameter_land_tif_path             | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/parameters/landclass/6_tif_multiband
-parameter_land_mode_path            | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/parameters/landclass/7_mode_land_class
+parameter_land_vrt3_path            | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/parameters/landclass/4_domain_vrt_epsg_4326
+parameter_land_vrt4_path            | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/parameters/landclass/5_multiband_domain_vrt_epsg_4326
+parameter_land_tif_path             | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/parameters/landclass/6_tif_multiband
+parameter_land_mode_path            | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/parameters/landclass/7_mode_land_class
 
 parameter_land_tif_name     | land_classes.tif
 
@@ -173,16 +173,16 @@ parameter_land_tif_name     | land_classes.tif
 # Intersection settings
 # =====================================================================
 
-intersect_dem_path                  | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/shapefiles/catchment_intersection/with_dem
+intersect_dem_path                  | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/shapefiles/catchment_intersection/with_dem
 intersect_dem_name          | catchment_with_merit_dem.shp
 
-intersect_soil_path                 | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/shapefiles/catchment_intersection/with_soilgrids
+intersect_soil_path                 | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/shapefiles/catchment_intersection/with_soilgrids
 intersect_soil_name         | catchment_with_soilgrids.shp
 
-intersect_land_path                 | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/shapefiles/catchment_intersection/with_modis
+intersect_land_path                 | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/shapefiles/catchment_intersection/with_modis
 intersect_land_name         | catchment_with_modis.shp
 
-intersect_forcing_path              | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/shapefiles/catchment_intersection/with_forcing
+intersect_forcing_path              | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/shapefiles/catchment_intersection/with_forcing
 
 intersect_routing_path      | default
 intersect_routing_name      | catchment_with_routing_basins.shp
@@ -198,10 +198,10 @@ experiment_id               | run1
 experiment_time_start       | default
 experiment_time_end         | default
 
-experiment_output_summa             | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/simulations/run1/SUMMA
+experiment_output_summa             | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/simulations/run1/SUMMA
 experiment_output_mizuRoute | default
 
-experiment_log_summa                | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/simulations/run1/SUMMA
+experiment_log_summa                | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/simulations/run1/SUMMA
 experiment_log_mizuroute    | default
 
 experiment_backup_settings  | yes
@@ -211,7 +211,7 @@ experiment_backup_settings  | yes
 # Experiment settings - SUMMA
 # =====================================================================
 
-settings_summa_path                 | /project/6079554/share/camels-mx/nawm_cwarhm_output/domain_MX_11028/lumped/settings/SUMMA
+settings_summa_path                 | /project/rrg-alpie/dorolin/Github/NAWM-CWARHM-MX/outputs/domain_MX_11028/lumped/settings/SUMMA
 
 settings_summa_filemanager  | fileManager.txt
 settings_summa_coldstate    | coldState.nc
@@ -247,7 +247,7 @@ settings_mizu_within_basin  | 0
 # IMPORTANT:
 # Replace this placeholder with the actual outlet COMID reported by
 # 00_prepare_domain_shapefiles/3_report_control_values.py.
-settings_mizu_make_outlet           | n/a
+settings_mizu_make_outlet    | n/a
 
 
 # =====================================================================
@@ -259,7 +259,7 @@ visualization_folder        | default
 # =====================================================================
 # STEP 11 - Additional spatial attributes
 # =====================================================================
-attribute_processing_mode                                            | lumped
+attribute_processing_mode                                            | distributed
 attribute_include_worldclim                                          | yes
 attribute_resume_existing                                            | yes
 attribute_output_path                                                | default

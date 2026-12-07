@@ -40,7 +40,7 @@ if [ ! -f "$CONTROL_FILE" ]; then
     exit 1
 fi
 
-SCRIPT_DIR="/home/armanhad/projects/rrg-mclark/armanhad/NAWM-CWARHM/00_prepare_domain_shapefiles"
+SCRIPT_DIR="/project/6102189/dorolin/Github/NAWM-CWARHM-MX/00_prepare_domain_shapefiles"
 
 source "${SCRIPT_DIR}/../load_nwam_fir.sh"
 

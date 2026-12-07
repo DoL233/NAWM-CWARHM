@@ -8,7 +8,7 @@
 
 set -euo pipefail
 
-CWARHM="/home/armanhad/projects/rrg-mclark/armanhad/NAWM-CWARHM"
+CWARHM="/project/6102189/dorolin/Github/NAWM-CWARHM-MX/"
 SCRIPT_DIR="${CWARHM}/4b_remapping/1_topo"
 
 ELEVATION_SCRIPT="${SCRIPT_DIR}/1_find_HRU_elevation_lumped.py"

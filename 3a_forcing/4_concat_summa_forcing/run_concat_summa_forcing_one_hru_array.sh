@@ -8,7 +8,7 @@
 
 set -eo pipefail
 
-SCRIPT_DIR="/home/armanhad/projects/rrg-mclark/armanhad/NAWM-CWARHM/3a_forcing/4_concat_summa_forcing"
+SCRIPT_DIR="/project/6102189/dorolin/Github/NAWM-CWARHM-MX/3a_forcing/4_concat_summa_forcing"
 
 if [[ $# -ne 1 ]]; then
     echo "Usage:"
@@ -72,7 +72,7 @@ echo "END_YM        : ${END_YM:-ALL}"
 echo "TIME HANDLING : preserve existing monthly UTC timestamps"
 echo "============================================================"
 
-source "/home/armanhad/projects/rrg-mclark/armanhad/NAWM-CWARHM/load_nwam_fir.sh"
+source "/project/6102189/dorolin/Github/NAWM-CWARHM-MX/load_nwam_fir.sh"
 
 set -u
 

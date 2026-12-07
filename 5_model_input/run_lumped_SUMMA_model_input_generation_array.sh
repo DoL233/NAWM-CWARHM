@@ -8,7 +8,7 @@
 
 set -euo pipefail
 
-CWARHM="/home/armanhad/projects/rrg-mclark/armanhad/NAWM-CWARHM"
+CWARHM="/project/6102189/dorolin/Github/NAWM-CWARHM-MX/"
 MODEL_INPUT="${CWARHM}/5_model_input"
 SUMMA="${MODEL_INPUT}/SUMMA"
 
