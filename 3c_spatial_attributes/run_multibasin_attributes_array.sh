@@ -17,7 +17,8 @@ source "$REPO_DIR/load_nwam_step11.sh"
 
 cd "$REPO_DIR/3c_spatial_attributes"
 
-LD_PRELOAD="$NWAM_STEP11_MPI_LIB" python run_multibasin_attributes.py \
+
+python run_multibasin_attributes.py \
     --task-file "$TASK_FILE" \
     --index "${SLURM_ARRAY_TASK_ID:?}" \
     --execute \

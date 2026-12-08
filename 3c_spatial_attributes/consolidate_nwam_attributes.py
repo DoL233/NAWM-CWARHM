@@ -197,7 +197,10 @@ def build_rows(domain, mode, modules, schema):
     unavailable = []
     for module, col, category, source, unit in catalog:
         row = {'Category': category, 'Attribute': col, 'Unit': unit, 'Source': source}
-        v = values.get((module, col))
+        source_col = col
+        if module == "pelletier":
+            source_col = source_col.replace("sedimentary_thickness_", "sedimentary_deposit_thickness_").replace("average_thickness_", "average_soil_and_sedimentary_deposit_thickness_")
+        v = values.get((module, source_col))
         if v is None: unavailable.append(f'{module}:{col}')
         for hru in ids:
             value = (v.loc[hru] if v is not None else math.nan)
